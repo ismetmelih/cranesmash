@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Crane Smash — Destek / Support</title>
+<meta name="description" content="Crane Smash destek sayfası — sık sorulan sorular ve iletişim. Crane Smash support — FAQ and contact.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  @font-face { font-family:"Baloo 2"; font-weight:800; font-display:swap; src:url(baloo-2-latin-ext-800-normal.woff2) format("woff2"); unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+  @font-face { font-family:"Baloo 2"; font-weight:800; font-display:swap; src:url(baloo-2-latin-800-normal.woff2) format("woff2"); unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+  :root { --navy:#14254a; --soft:#4f5f80; --orange:#ff8a1f; --yellow:#ffc629; --line:#d7e2f3; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--navy); line-height:1.55; -webkit-text-size-adjust:100%;
+         background:linear-gradient(180deg,#5fb8ff 0%,#a9dcff 340px,#eef6ff 700px,#eef6ff 100%); min-height:100vh; }
+  .fun { font-family:"Baloo 2",-apple-system,"Segoe UI",sans-serif; font-weight:800; }
+  header { text-align:center; padding:calc(env(safe-area-inset-top) + 40px) 20px 10px; position:relative; }
+  .jib { height:22px; margin:0 auto 26px; max-width:760px; border-radius:6px;
+         background:repeating-linear-gradient(135deg,#ffc629 0 14px,#f2a400 14px 18px); box-shadow:0 4px 0 #c97f00; }
+  .icon { width:132px; height:132px; border-radius:30px; box-shadow:0 8px 0 rgba(20,37,74,.18),0 12px 30px rgba(20,37,74,.25); border:4px solid #fff; display:block; margin:0 auto; }
+  h1 { margin:18px 0 0; font-size:46px; line-height:1; color:#fff; letter-spacing:1px;
+       text-shadow:0 3px 0 #1f5fb5,0 5px 0 rgba(20,37,74,.35); -webkit-text-stroke:2px #1f5fb5; paint-order:stroke fill; }
+  .badge { display:inline-block; margin-top:14px; padding:6px 18px 4px; border-radius:999px; font-size:20px; color:#fff;
+           background:linear-gradient(180deg,#ff9f3d,#ff6a1a); box-shadow:0 4px 0 #b34500; }
+  .tabs { display:flex; justify-content:center; gap:10px; margin:22px 0 6px; }
+  .tabs button { border:0; border-radius:14px; padding:8px 20px 6px; font-size:18px; cursor:pointer; color:var(--navy); background:#fff; box-shadow:0 4px 0 #b9c9e3; }
+  .tabs button.on { background:linear-gradient(180deg,#ffd54a,#ffb21f); box-shadow:0 4px 0 #c97f00; }
+  main { max-width:760px; margin:0 auto; padding:10px 18px calc(env(safe-area-inset-bottom) + 50px); }
+  .card { background:#fff; border-radius:22px; padding:20px 22px; margin:18px 0; box-shadow:0 6px 0 #c6d6ee; border:2px solid var(--line); }
+  h2 { margin:0 0 8px; font-size:26px; line-height:1.1; }
+  h3 { margin:16px 0 4px; font-size:17px; }
+  p { margin:6px 0; }
+  .mail { display:inline-block; margin-top:10px; padding:12px 22px 10px; border-radius:16px; color:#fff; text-decoration:none; font-size:20px; max-width:100%; overflow-wrap:anywhere;
+          background:linear-gradient(180deg,#4fd36b,#22a447); box-shadow:0 5px 0 #137a30; }
+  .addr { margin:10px 0 4px; font-weight:700; font-size:15px; overflow-wrap:anywhere; }
+  .muted { color:var(--soft); font-size:14px; }
+  footer { text-align:center; color:var(--soft); font-size:14px; padding:6px 18px 30px; }
+  footer a, .card a.link { color:#1d4fb8; }
+  [data-lang] { display:none; }
+  [data-lang].show { display:block; }
+</style>
+</head>
+<body>
+<header>
+  <div class="jib" aria-hidden="true"></div>
+  <img class="icon" src="icon.png" alt="Crane Smash">
+  <h1 class="fun">Crane Smash</h1>
+  <div class="badge fun" id="badge">ÇOK YAKINDA</div>
+  <div class="tabs">
+    <button id="b-tr" class="fun on" onclick="setLang('tr')">Türkçe</button>
+    <button id="b-en" class="fun" onclick="setLang('en')">English</button>
+  </div>
+</header>
+<main>
+
+<div data-lang="tr" class="show">
+  <div class="card">
+    <h2 class="fun">Destek</h2>
+    <p>Crane Smash, vinçle top bırakıp eşyaları platformdan düşürdüğün bir fizik bulmaca oyunudur. Bir sorun mu yaşadın, bir fikrin mi var? Bize yaz, en kısa sürede dönüş yapalım.</p>
+    <a class="mail fun" href="mailto:ismetmelihaydogdu4134@gmail.com?subject=Crane%20Smash%20Destek">✉ BİZE YAZ</a>
+    <p class="addr">ismetmelihaydogdu4134@gmail.com</p>
+    <p class="muted">Yazarken telefon modelini ve sorunu yaşadığın bölümü eklersen daha hızlı yardımcı olabiliriz.</p>
+  </div>
+  <div class="card">
+    <h2 class="fun">Sık sorulan sorular</h2>
+    <h3>Oyun internetsiz oynanır mı?</h3>
+    <p>Evet. Tüm bölümler internetsiz oynanır. İnternet sadece skor tablosu ve bulut yedek için kullanılır.</p>
+    <h3>Telefon değiştiriyorum, ilerlemem ne olacak?</h3>
+    <p>Ayarlar → <b>Bulut Yedek</b> → <b>Şimdi Yedekle</b> ile yedek al ve çıkan kodu not et. Yeni telefonda aynı ekrandan <b>Kodla Geri Yükle</b> diyerek kodunu gir; ilerlemen, coinlerin ve topların geri gelir.</p>
+    <h3>Skor tablosundaki ismimi nasıl değiştiririm?</h3>
+    <p>Skor tablosunu aç ve <b>Yeni İsim</b> düğmesine dokun. Uygunsuz isimler filtrelenir.</p>
+    <h3>Uygunsuz bir isim gördüm.</h3>
+    <p>Skor tablosunda o oyuncunun satırına dokun; <b>Şikâyet Et</b> ile bildirebilir veya <b>Engelle</b> ile bir daha görmeyebilirsin. Çok şikâyet alan isimler otomatik gizlenir, bildirimler 48 saat içinde incelenir.</p>
+    <h3>Verilerimi nasıl silerim?</h3>
+    <p>Ayarlar ekranının altındaki <b>Verilerimi sil</b> ile skor tablosu kaydın, bulut yedeğin ve anonim kimliğin sunucudan, ilerlemen de telefondan silinir. Ayrıntılar <a class="link" href="privacy.html">Gizlilik Politikası</a>’nda.</p>
+    <h3>Reklam veya uygulama içi satın alma var mı?</h3>
+    <p>Hayır. Coinler ve toplar tamamen oynayarak kazanılır.</p>
+  </div>
+</div>
+
+<div data-lang="en">
+  <div class="card">
+    <h2 class="fun">Support</h2>
+    <p>Crane Smash is a physics puzzle game where you drop balls from a crane to knock items off platforms. Having a problem or got an idea? Write to us and we will get back to you as soon as possible.</p>
+    <a class="mail fun" href="mailto:ismetmelihaydogdu4134@gmail.com?subject=Crane%20Smash%20Support">✉ EMAIL US</a>
+    <p class="addr">ismetmelihaydogdu4134@gmail.com</p>
+    <p class="muted">Including your phone model and the level where the problem happened helps us help you faster.</p>
+  </div>
+  <div class="card">
+    <h2 class="fun">FAQ</h2>
+    <h3>Can I play offline?</h3>
+    <p>Yes. Every level works offline. The internet is only used for the leaderboard and cloud backup.</p>
+    <h3>I’m getting a new phone. What about my progress?</h3>
+    <p>Go to Settings → <b>Cloud Backup</b> → <b>Back Up Now</b> and write down your code. On the new phone, open the same screen, tap <b>Restore With Code</b> and enter it; your progress, coins and balls come back.</p>
+    <h3>How do I change my leaderboard name?</h3>
+    <p>Open the leaderboard and tap <b>New Name</b>. Inappropriate names are filtered.</p>
+    <h3>I saw an inappropriate name.</h3>
+    <p>Tap that player’s row on the leaderboard: <b>Report</b> it, or <b>Block</b> it so you never see it again. Names with many reports are hidden automatically, and reports are reviewed within 48 hours.</p>
+    <h3>How do I delete my data?</h3>
+    <p>Use <b>Delete my data</b> at the bottom of the Settings screen. It removes your leaderboard entry, cloud backup and anonymous ID from the server and your progress from the phone. See the <a class="link" href="privacy.html">Privacy Policy</a> for details.</p>
+    <h3>Are there ads or in-app purchases?</h3>
+    <p>No. Coins and balls are earned by playing.</p>
+  </div>
+</div>
+
+</main>
+<footer>
+  <a href="privacy.html" id="plink">Gizlilik Politikası</a><br>
+  © 2026 İsmet Melih Aydoğdu
+</footer>
+<script>
+  function setLang(l) {
+    document.querySelectorAll('[data-lang]').forEach(function (e) { e.classList.toggle('show', e.dataset.lang === l); });
+    document.getElementById('b-tr').classList.toggle('on', l === 'tr');
+    document.getElementById('b-en').classList.toggle('on', l === 'en');
+    document.getElementById('badge').textContent = l === 'tr' ? 'ÇOK YAKINDA' : 'COMING SOON';
+    document.getElementById('plink').textContent = l === 'tr' ? 'Gizlilik Politikası' : 'Privacy Policy';
+    document.documentElement.lang = l;
+  }
+  var q = location.hash.replace('#', '');
+  if (q === 'en' || q === 'tr') setLang(q);
+  else if (!/^tr/i.test(navigator.language || '')) setLang('en');
+</script>
+</body>
+</html>

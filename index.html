@@ -3,79 +3,121 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Crane Smash — Destek / Support</title>
-<meta name="description" content="Crane Smash destek sayfası — sık sorulan sorular ve iletişim. Crane Smash support — FAQ and contact.">
+<title>Crane Smash — App Store'da yayında / Out now</title>
+<meta name="description" content="Crane Smash App Store'da yayında: vinci salla, topu bırak, hepsini yık! 200 bölüm, 10 dünya, reklamsız. Out now on the App Store.">
+<meta name="apple-itunes-app" content="app-id=6841662229">
+<meta name="theme-color" content="#0a1a78">
+<meta property="og:title" content="Crane Smash">
+<meta property="og:description" content="Vinci salla, topu bırak, hepsini yık! App Store'da yayında.">
+<meta property="og:image" content="https://ismetmelih.github.io/cranesmash/share.jpg">
+<meta property="og:url" content="https://ismetmelih.github.io/cranesmash/">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
   @font-face { font-family:"Baloo 2"; font-weight:800; font-display:swap; src:url(baloo-2-latin-ext-800-normal.woff2) format("woff2"); unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
   @font-face { font-family:"Baloo 2"; font-weight:800; font-display:swap; src:url(baloo-2-latin-800-normal.woff2) format("woff2"); unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
-  :root { --navy:#14254a; --soft:#4f5f80; --orange:#ff8a1f; --yellow:#ffc629; --line:#d7e2f3; }
+  :root { --navy:#101a44; --soft:#55618a; --line:#e3e8f6; --blue:#1b3fe0; }
   * { box-sizing:border-box; }
-  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--navy); line-height:1.55; -webkit-text-size-adjust:100%;
-         background:linear-gradient(180deg,#5fb8ff 0%,#a9dcff 340px,#eef6ff 700px,#eef6ff 100%); min-height:100vh; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--navy); line-height:1.6; -webkit-text-size-adjust:100%; background:#f5f7fd; }
   .fun { font-family:"Baloo 2",-apple-system,"Segoe UI",sans-serif; font-weight:800; }
-  header { text-align:center; padding:calc(env(safe-area-inset-top) + 40px) 20px 10px; position:relative; }
-  .jib { height:22px; margin:0 auto 26px; max-width:760px; border-radius:6px;
-         background:repeating-linear-gradient(135deg,#ffc629 0 14px,#f2a400 14px 18px); box-shadow:0 4px 0 #c97f00; }
-  .icon { width:132px; height:132px; border-radius:30px; box-shadow:0 8px 0 rgba(20,37,74,.18),0 12px 30px rgba(20,37,74,.25); border:4px solid #fff; display:block; margin:0 auto; }
-  h1 { margin:18px 0 0; font-size:46px; line-height:1; color:#fff; letter-spacing:1px;
-       text-shadow:0 3px 0 #1f5fb5,0 5px 0 rgba(20,37,74,.35); -webkit-text-stroke:2px #1f5fb5; paint-order:stroke fill; }
-  .badge { display:inline-block; margin-top:14px; padding:6px 18px 4px; border-radius:999px; font-size:20px; color:#fff;
-           background:linear-gradient(180deg,#ff9f3d,#ff6a1a); box-shadow:0 4px 0 #b34500; }
-  .tabs { display:flex; justify-content:center; gap:10px; margin:22px 0 6px; }
-  .tabs button { border:0; border-radius:14px; padding:8px 20px 6px; font-size:18px; cursor:pointer; color:var(--navy); background:#fff; box-shadow:0 4px 0 #b9c9e3; }
-  .tabs button.on { background:linear-gradient(180deg,#ffd54a,#ffb21f); box-shadow:0 4px 0 #c97f00; }
-  main { max-width:760px; margin:0 auto; padding:10px 18px calc(env(safe-area-inset-bottom) + 50px); }
-  .card { background:#fff; border-radius:22px; padding:20px 22px; margin:18px 0; box-shadow:0 6px 0 #c6d6ee; border:2px solid var(--line); }
-  h2 { margin:0 0 8px; font-size:26px; line-height:1.1; }
-  h3 { margin:16px 0 4px; font-size:17px; }
+  .hero { position:relative; overflow:hidden; color:#fff; text-align:center; background:#0a1a78 url(hero.webp) center top/var(--bw) auto no-repeat; padding:0 18px 0; --bw:185vw; }
+  @media (min-width:481px) { .hero { --bw:135vw; } }
+  @media (min-width:900px) { .hero { --bw:100vw; } }
+  .hero::after { content:""; position:absolute; left:0; right:0; bottom:0; height:120px; background:linear-gradient(180deg,rgba(8,16,80,0),rgba(8,16,80,.75)); pointer-events:none; }
+  .tabs { position:absolute; z-index:4; right:16px; top:calc(env(safe-area-inset-top) + 16px); display:flex; gap:4px; padding:4px; border-radius:99px; background:rgba(8,14,70,.72); }
+  .tabs button { border:0; border-radius:99px; min-width:44px; height:36px; padding:0 14px; font:600 14px/36px -apple-system,"Segoe UI",sans-serif; color:#cfd8ff; background:none; cursor:pointer; }
+  .tabs button.on { background:#fff; color:var(--navy); }
+  .logo { display:block; width:min(330px,70vw); height:auto; margin:0 auto; position:relative; z-index:2; filter:drop-shadow(0 14px 18px rgba(0,0,30,.5)); }
+  .pad { height:calc(var(--bw)*.111); }
+  @media (min-width:900px) { .logo { width:clamp(400px,34vw,560px); } }
+  h1 { margin:14px 0 0; font-size:clamp(34px,9vw,56px); line-height:1.02; letter-spacing:-.01em; position:relative; z-index:2; text-wrap:balance; text-shadow:0 4px 18px rgba(0,0,40,.45); }
+  h1 em { font-style:normal; color:#ffd23c; }
+  .lead { margin:10px auto 0; max-width:480px; font-size:17px; color:#dfe6ff; position:relative; z-index:2; text-wrap:balance; }
+  .stores { position:relative; z-index:3; display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin:22px 0 0; }
+  .store { display:flex; align-items:center; gap:13px; height:64px; padding:0 22px 0 18px; border-radius:16px; background:#000; color:#fff; text-decoration:none; text-align:left; box-shadow:0 12px 28px rgba(0,0,30,.4); transition:transform .15s; }
+  a.store:hover { transform:translateY(-2px); } a.store:active { transform:scale(.97); }
+  a:focus-visible, button:focus-visible { outline:3px solid #ffd23c; outline-offset:3px; }
+  .store svg { height:32px; } .store img { height:30px; }
+  .store small { display:block; font-size:12.5px; line-height:1.1; font-weight:500; opacity:.92; } .store b { display:block; font-size:21px; line-height:1.15; letter-spacing:-.02em; }
+  .store.soon { background:rgba(0,0,0,.72); }
+  @media (max-width:480px) { .stores { flex-wrap:nowrap; gap:9px; margin-left:-4px; margin-right:-4px; } .store { flex:1 1 0; justify-content:center; padding:0 8px; gap:9px; height:60px; } .store b { font-size:18px; } .store small { font-size:11.5px; } .store svg { height:27px; } .store img { height:25px; } }
+  .phones { position:relative; z-index:1; display:flex; justify-content:center; align-items:flex-start; margin:34px auto 0; height:clamp(300px,74vw,440px); max-width:760px; }
+  .ph { flex:none; width:clamp(150px,41vw,236px); border-radius:clamp(24px,6.4vw,38px); padding:clamp(5px,1.3vw,8px); background:linear-gradient(145deg,#39436a,#0a0d18 45%); box-shadow:0 26px 50px rgba(0,0,30,.55),inset 0 0 0 1.5px #56608c; position:relative; }
+  .ph img { display:block; width:100%; height:auto; border-radius:clamp(19px,5.2vw,31px); }
+  .ph::after { content:""; position:absolute; left:37%; right:37%; top:clamp(12px,3vw,18px); height:clamp(10px,2.7vw,16px); border-radius:99px; background:#0a0d18; }
+  .ph.l { transform:rotate(-8deg) translate(12%,16%); } .ph.r { transform:rotate(8deg) translate(-12%,16%); } .ph.c { z-index:2; width:clamp(166px,45vw,262px); }
+  .stats { max-width:860px; margin:0 auto; padding:26px 14px 6px; display:grid; grid-template-columns:repeat(3,1fr); gap:20px 8px; text-align:center; }
+  .stats img { height:46px; width:auto; } .stats b { display:block; font-size:28px; line-height:1.1; } .stats span { font-size:14px; color:var(--soft); }
+  @media (min-width:720px) { .stats { grid-template-columns:repeat(6,1fr); } }
+  main { max-width:760px; margin:0 auto; padding:10px 18px calc(env(safe-area-inset-bottom) + 34px); }
+  .card { background:#fff; border-radius:22px; padding:22px; margin:18px 0; border:1px solid var(--line); }
+  h2 { margin:0 0 8px; font-size:28px; line-height:1.1; }
   p { margin:6px 0; }
-  .mail { display:inline-block; margin-top:10px; padding:12px 22px 10px; border-radius:16px; color:#fff; text-decoration:none; font-size:20px; max-width:100%; overflow-wrap:anywhere;
-          background:linear-gradient(180deg,#4fd36b,#22a447); box-shadow:0 5px 0 #137a30; }
-  .addr { margin:10px 0 4px; font-weight:700; font-size:15px; overflow-wrap:anywhere; }
+  details { border-top:1px solid var(--line); } details:first-of-type { border-top:0; }
+  summary { list-style:none; cursor:pointer; padding:14px 34px 14px 0; font-weight:650; font-size:16.5px; position:relative; } summary::-webkit-details-marker { display:none; }
+  summary::after { content:""; position:absolute; right:6px; top:21px; width:9px; height:9px; border-right:2.5px solid var(--blue); border-bottom:2.5px solid var(--blue); transform:rotate(45deg); transition:transform .2s; } details[open] summary::after { transform:rotate(225deg); top:25px; }
+  details p { margin:0 0 16px; color:#33406b; }
+  .mail { display:inline-block; margin-top:12px; padding:13px 22px; border-radius:14px; color:#fff; text-decoration:none; font-weight:650; font-size:16.5px; background:var(--blue); }
+  .addr { margin:12px 0 2px; font-weight:600; font-size:15px; overflow-wrap:anywhere; }
+  .chal { position:relative; z-index:3; max-width:520px; margin:22px auto 0; padding:16px 18px; border-radius:20px; background:rgba(8,14,80,.72); border:1.5px solid rgba(255,210,60,.75); } .chal h2 { font-size:24px; color:#ffd23c; } .chal[hidden] { display:none; }
   .muted { color:var(--soft); font-size:14px; }
-  footer { text-align:center; color:var(--soft); font-size:14px; padding:6px 18px 30px; }
-  footer a, .card a.link { color:#1d4fb8; }
-  [data-lang] { display:none; }
-  [data-lang].show { display:block; }
+  footer { text-align:center; color:var(--soft); font-size:14px; padding:0 18px 36px; }
+  footer a, .card a.link { color:var(--blue); }
+  [data-lang] { display:none; } [data-lang].show { display:block; }
+  @media (prefers-reduced-motion:reduce) { * { transition:none!important; scroll-behavior:auto!important; } }
 </style>
 </head>
 <body>
-<header>
-  <div class="jib" aria-hidden="true"></div>
-  <img class="icon" src="icon.png" alt="Crane Smash">
-  <h1 class="fun">Crane Smash</h1>
-  <div class="badge fun" id="badge">ÇOK YAKINDA</div>
-  <div class="tabs">
-    <button id="b-tr" class="fun on" onclick="setLang('tr')">Türkçe</button>
-    <button id="b-en" class="fun" onclick="setLang('en')">English</button>
+<header class="hero">
+  <div class="tabs" role="group" aria-label="Language">
+    <button id="b-tr" class="on" onclick="setLang('tr')">TR</button>
+    <button id="b-en" onclick="setLang('en')">EN</button>
+  </div>
+  <div class="pad"></div>
+  <img class="logo" src="logo.webp" width="920" height="533" alt="Crane Smash">
+  <h1 class="fun" id="h"></h1>
+  <p class="lead" id="lead"></p>
+  <div class="chal" id="chal" hidden>
+    <h2 class="fun" id="chal-h"></h2>
+    <p id="chal-p"></p>
+  </div>
+  <div class="stores">
+    <a class="store" href="https://apps.apple.com/app/id6841662229"><svg viewBox="8.6 7.6 18.6 23" aria-hidden="true"><path fill="#fff" d="M24.76888,20.30068a4.94881,4.94881,0,0,1,2.35656-4.15206,5.06566,5.06566,0,0,0-3.99116-2.15768c-1.67924-.17626-3.30719,1.00483-4.1629,1.00483-.87227,0-2.18977-.98733-3.6085-.95814a5.31529,5.31529,0,0,0-4.47292,2.72787c-1.934,3.34842-.49141,8.26947,1.3612,10.97608.9269,1.32535,2.01018,2.8058,3.42763,2.7533,1.38706-.05753,1.9051-.88448,3.5794-.88448,1.65876,0,2.14479.88448,3.591.8511,1.48838-.02416,2.42613-1.33124,3.32051-2.66914a10.962,10.962,0,0,0,1.51842-3.09251A4.78205,4.78205,0,0,1,24.76888,20.30068Z"/><path fill="#fff" d="M22.03725,12.21089a4.87248,4.87248,0,0,0,1.11452-3.49062,4.95746,4.95746,0,0,0-3.20758,1.65961,4.63634,4.63634,0,0,0-1.14371,3.36139A4.09905,4.09905,0,0,0,22.03725,12.21089Z"/></svg><span><small id="as1"></small><b>App Store</b></span></a>
+    <div class="store soon"><img src="play.png" alt=""><span><small id="gp1"></small><b>Google Play</b></span></div>
+  </div>
+  <div class="phones" aria-hidden="true">
+    <div class="ph l"><img id="mapshot" src="s-map-tr.webp" width="480" height="1040" alt=""></div>
+    <div class="ph c"><img src="s-smash.webp" width="480" height="1040" alt=""></div>
+    <div class="ph r"><img src="s-cage.webp" width="480" height="1040" alt=""></div>
   </div>
 </header>
+<section class="stats">
+  <div><img src="ic_flag.webp" alt=""><b class="fun">200</b><span id="st-levels"></span></div>
+  <div><img src="ic_globe.webp" alt=""><b class="fun">10</b><span id="st-worlds"></span></div>
+  <div><img src="ic_crown.webp" alt=""><b class="fun">10</b><span id="st-bosses"></span></div>
+  <div><img src="ic_plusball.webp" alt=""><b class="fun">30</b><span id="st-balls"></span></div>
+  <div><img src="ic_bomb.webp" alt=""><b class="fun">7</b><span id="st-boosters"></span></div>
+  <div><img src="ic_lang.webp" alt=""><b class="fun">10</b><span id="st-langs"></span></div>
+</section>
 <main>
-
 <div data-lang="tr" class="show">
-  <div class="card">
+  <div class="card" id="destek">
     <h2 class="fun">Destek</h2>
     <p>Crane Smash, vinçle top bırakıp eşyaları platformdan düşürdüğün bir fizik bulmaca oyunudur. Bir sorun mu yaşadın, bir fikrin mi var? Bize yaz, en kısa sürede dönüş yapalım.</p>
-    <a class="mail fun" href="mailto:ismetmelihaydogdu4134@gmail.com?subject=Crane%20Smash%20Destek">✉ BİZE YAZ</a>
+    <a class="mail" href="mailto:ismetmelihaydogdu4134@gmail.com?subject=Crane%20Smash%20Destek">Bize yaz</a>
     <p class="addr">ismetmelihaydogdu4134@gmail.com</p>
     <p class="muted">Yazarken telefon modelini ve sorunu yaşadığın bölümü eklersen daha hızlı yardımcı olabiliriz.</p>
   </div>
   <div class="card">
     <h2 class="fun">Sık sorulan sorular</h2>
-    <h3>Oyun internetsiz oynanır mı?</h3>
-    <p>Evet. Tüm bölümler internetsiz oynanır. İnternet sadece skor tablosu ve bulut yedek için kullanılır.</p>
-    <h3>Telefon değiştiriyorum, ilerlemem ne olacak?</h3>
-    <p>Ayarlar → <b>Bulut Yedek</b> → <b>Şimdi Yedekle</b> ile yedek al ve çıkan kodu not et. Yeni telefonda aynı ekrandan <b>Kodla Geri Yükle</b> diyerek kodunu gir; ilerlemen, coinlerin ve topların geri gelir.</p>
-    <h3>Skor tablosundaki ismimi nasıl değiştiririm?</h3>
-    <p>Skor tablosunu aç ve <b>Yeni İsim</b> düğmesine dokun. Uygunsuz isimler filtrelenir.</p>
-    <h3>Uygunsuz bir isim gördüm.</h3>
-    <p>Skor tablosunda o oyuncunun satırına dokun; <b>Şikâyet Et</b> ile bildirebilir veya <b>Engelle</b> ile bir daha görmeyebilirsin. Çok şikâyet alan isimler otomatik gizlenir, bildirimler 48 saat içinde incelenir.</p>
-    <h3>Verilerimi nasıl silerim?</h3>
-    <p>Ayarlar ekranının altındaki <b>Verilerimi sil</b> ile skor tablosu kaydın, bulut yedeğin ve anonim kimliğin sunucudan, ilerlemen de telefondan silinir. Ayrıntılar <a class="link" href="privacy.html">Gizlilik Politikası</a>’nda.</p>
-    <h3>Reklam veya uygulama içi satın alma var mı?</h3>
-    <p>Hayır. Coinler ve toplar tamamen oynayarak kazanılır.</p>
+    <details><summary>Oyun internetsiz oynanır mı?</summary><p>Evet. Tüm bölümler internetsiz oynanır. İnternet sadece skor tablosu ve bulut yedek için kullanılır.</p></details>
+    <details><summary>Telefon değiştiriyorum, ilerlemem ne olacak?</summary><p>Ayarlar → <b>Bulut Yedek</b> → <b>Şimdi Yedekle</b> ile yedek al ve çıkan kodu not et. Yeni telefonda aynı ekrandan <b>Kodla Geri Yükle</b> diyerek kodunu gir; ilerlemen, coinlerin ve topların geri gelir.</p></details>
+    <details><summary>Skor tablosundaki ismimi nasıl değiştiririm?</summary><p>Skor tablosunu aç ve <b>İsmi Değiştir</b>’e dokun. Uygunsuz isimler filtrelenir.</p></details>
+    <details><summary>Uygunsuz bir isim gördüm.</summary><p>Skor tablosunda o oyuncunun satırına dokun; <b>Şikâyet Et</b> ile bildirebilir veya <b>Engelle</b> ile bir daha görmeyebilirsin. Çok şikâyet alan isimler otomatik gizlenir, bildirimler 48 saat içinde incelenir.</p></details>
+    <details><summary>Verilerimi nasıl silerim?</summary><p>Ayarlar ekranının altındaki <b>Verilerimi sil</b> ile skor tablosu kaydın, bulut yedeğin ve anonim kimliğin sunucudan, ilerlemen de telefondan silinir. Ayrıntılar <a class="link" href="privacy.html">Gizlilik Politikası</a>’nda.</p></details>
+    <details><summary>Reklam veya uygulama içi satın alma var mı?</summary><p>Hayır. Coinler ve toplar tamamen oynayarak kazanılır.</p></details>
   </div>
 </div>
 
@@ -83,24 +125,18 @@
   <div class="card">
     <h2 class="fun">Support</h2>
     <p>Crane Smash is a physics puzzle game where you drop balls from a crane to knock items off platforms. Having a problem or got an idea? Write to us and we will get back to you as soon as possible.</p>
-    <a class="mail fun" href="mailto:ismetmelihaydogdu4134@gmail.com?subject=Crane%20Smash%20Support">✉ EMAIL US</a>
+    <a class="mail" href="mailto:ismetmelihaydogdu4134@gmail.com?subject=Crane%20Smash%20Support">Email us</a>
     <p class="addr">ismetmelihaydogdu4134@gmail.com</p>
     <p class="muted">Including your phone model and the level where the problem happened helps us help you faster.</p>
   </div>
   <div class="card">
     <h2 class="fun">FAQ</h2>
-    <h3>Can I play offline?</h3>
-    <p>Yes. Every level works offline. The internet is only used for the leaderboard and cloud backup.</p>
-    <h3>I’m getting a new phone. What about my progress?</h3>
-    <p>Go to Settings → <b>Cloud Backup</b> → <b>Back Up Now</b> and write down your code. On the new phone, open the same screen, tap <b>Restore With Code</b> and enter it; your progress, coins and balls come back.</p>
-    <h3>How do I change my leaderboard name?</h3>
-    <p>Open the leaderboard and tap <b>New Name</b>. Inappropriate names are filtered.</p>
-    <h3>I saw an inappropriate name.</h3>
-    <p>Tap that player’s row on the leaderboard: <b>Report</b> it, or <b>Block</b> it so you never see it again. Names with many reports are hidden automatically, and reports are reviewed within 48 hours.</p>
-    <h3>How do I delete my data?</h3>
-    <p>Use <b>Delete my data</b> at the bottom of the Settings screen. It removes your leaderboard entry, cloud backup and anonymous ID from the server and your progress from the phone. See the <a class="link" href="privacy.html">Privacy Policy</a> for details.</p>
-    <h3>Are there ads or in-app purchases?</h3>
-    <p>No. Coins and balls are earned by playing.</p>
+    <details><summary>Can I play offline?</summary><p>Yes. Every level works offline. The internet is only used for the leaderboard and cloud backup.</p></details>
+    <details><summary>I’m getting a new phone. What about my progress?</summary><p>Go to Settings → <b>Cloud Backup</b> → <b>Back Up Now</b> and write down your code. On the new phone, open the same screen, tap <b>Restore With Code</b> and enter it; your progress, coins and balls come back.</p></details>
+    <details><summary>How do I change my leaderboard name?</summary><p>Open the leaderboard and tap <b>Change Name</b>. Inappropriate names are filtered.</p></details>
+    <details><summary>I saw an inappropriate name.</summary><p>Tap that player’s row on the leaderboard: <b>Report</b> it, or <b>Block</b> it so you never see it again. Names with many reports are hidden automatically, and reports are reviewed within 48 hours.</p></details>
+    <details><summary>How do I delete my data?</summary><p>Use <b>Delete my data</b> at the bottom of the Settings screen. It removes your leaderboard entry, cloud backup and anonymous ID from the server and your progress from the phone. See the <a class="link" href="privacy.html">Privacy Policy</a> for details.</p></details>
+    <details><summary>Are there ads or in-app purchases?</summary><p>No. Coins and balls are earned by playing.</p></details>
   </div>
 </div>
 
@@ -114,13 +150,37 @@
     document.querySelectorAll('[data-lang]').forEach(function (e) { e.classList.toggle('show', e.dataset.lang === l); });
     document.getElementById('b-tr').classList.toggle('on', l === 'tr');
     document.getElementById('b-en').classList.toggle('on', l === 'en');
-    document.getElementById('badge').textContent = l === 'tr' ? 'ÇOK YAKINDA' : 'COMING SOON';
+    var T = l === 'tr'
+      ? { h:"App Store'da <em>yayında!</em>", lead:'Vinci salla, topu doğru anda bırak, raflarda ne varsa yık. Ücretsiz ve reklamsız.', as1:'Hemen indir', gp1:'Çok yakında', levels:'Bölüm', worlds:'Dünya', bosses:'Dev boss', balls:'Top', boosters:'Güçlendirici', langs:'Dil' }
+      : { h:'Now live on <em>the App Store!</em>', lead:'Swing the crane, drop the ball at the right moment and smash everything on the shelves. Free, with no ads.', as1:'Download on the', gp1:'Coming soon', levels:'Levels', worlds:'Worlds', bosses:'Giant bosses', balls:'Balls', boosters:'Boosters', langs:'Languages' };
+    document.getElementById('h').innerHTML = T.h;
+    ['lead', 'as1', 'gp1'].forEach(function (k) { document.getElementById(k).textContent = T[k]; });
+    ['levels', 'worlds', 'bosses', 'balls', 'boosters', 'langs'].forEach(function (k) { document.getElementById('st-' + k).textContent = T[k]; });
+    document.getElementById('mapshot').src = 's-map-' + l + '.webp';
     document.getElementById('plink').textContent = l === 'tr' ? 'Gizlilik Politikası' : 'Privacy Policy';
     document.documentElement.lang = l;
   }
-  var q = location.hash.replace('#', '');
-  if (q === 'en' || q === 'tr') setLang(q);
-  else if (!/^tr/i.test(navigator.language || '')) setLang('en');
+  var P = new URLSearchParams(location.search);
+  var q = location.hash.replace('#', '') || P.get('l') || '';
+  var lang = (q === 'en' || q === 'tr') ? q : (/^tr/i.test(navigator.language || '') ? 'tr' : 'en');
+  // challenge links shared from the game: ?c=level&b=balls&s=stars | ?e=endless stage | ?g=1
+  function num(k, lo, hi) { var v = parseInt(P.get(k), 10); return v >= lo && v <= hi ? v : 0; }
+  var CH = { c: num('c', 1, 200), b: num('b', 1, 20), s: num('s', 1, 3), e: num('e', 1, 100000), g: P.get('g') === '1' };
+  function showChal(l) {
+    var box = document.getElementById('chal');
+    if (!CH.c && !CH.e && !CH.g) { box.hidden = true; return; }
+    var tr = l === 'tr', stars = CH.s ? ' ' + '⭐'.repeat(CH.s) : '';
+    document.getElementById('chal-h').textContent = tr ? '🏆 Sana meydan okundu!' : '🏆 You’ve been challenged!';
+    document.getElementById('chal-p').textContent = CH.c
+      ? (tr ? 'Arkadaşın Crane Smash’te ' + CH.c + '. bölümü ' + CH.b + ' topla geçti' + stars + '. Sen daha iyisini yapabilir misin?'
+            : 'Your friend beat level ' + CH.c + ' of Crane Smash with ' + CH.b + ' ball' + (CH.b > 1 ? 's' : '') + stars + '. Can you do better?')
+      : CH.e ? (tr ? 'Arkadaşın Crane Smash sonsuz modda ' + CH.e + '. aşamaya ulaştı. Onu geçebilir misin?'
+                   : 'Your friend reached stage ' + CH.e + ' in Crane Smash endless mode. Can you beat it?')
+      : (tr ? 'Arkadaşın Crane Smash’te ortalığı yıktı. Sıra sende!' : 'Your friend is smashing it in Crane Smash. Your turn!');
+    box.hidden = false;
+  }
+  var _set = setLang; setLang = function (l) { _set(l); showChal(l); };
+  setLang(lang);
 </script>
 </body>
 </html>
